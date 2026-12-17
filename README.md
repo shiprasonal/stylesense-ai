@@ -149,7 +149,7 @@ Open http://localhost:5173 in your browser.
 **Shipra Sonal**
 
 - GitHub: https://github.com/shiprasonal
-- LinkedIn: https://www.linkedin.com/in/shipra-sonal/
+- LinkedIn: https://www.linkedin.com/in/shipra-sonal-554a50258/
 
 ---
 
