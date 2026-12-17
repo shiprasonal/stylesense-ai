@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:5000/api';
+﻿const API_URL = 'https://stylesense-ai-server.onrender.com/api';
 
 export async function generateOutfit({ occasion, weather, mood, personType }) {
   const res = await fetch(`${API_URL}/outfit`, {
