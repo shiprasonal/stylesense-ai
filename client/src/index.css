@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-body bg-brand-cream text-brand-dark;
+  }
+  h1, h2, h3 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-to-r from-brand-pink to-brand-purple text-white font-semibold px-6 py-3 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-0.5;
+  }
+  .card {
+    @apply bg-white rounded-2xl shadow-md p-6 border border-brand-peach/30;
+  }
+  .input-field {
+    @apply w-full px-4 py-3 rounded-xl border border-brand-peach/50 focus:border-brand-pink focus:outline-none focus:ring-2 focus:ring-brand-pink/20 transition bg-white;
+  }
+  .label-text {
+    @apply block text-sm font-semibold text-brand-dark/80 mb-2;
+  }
+}
